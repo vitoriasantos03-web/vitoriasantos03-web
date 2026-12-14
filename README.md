@@ -15,6 +15,7 @@ Já atendi mais de 100 clientes entre trabalho autônomo e a Infotec, atuando do
 
 - [Vitória Finance](https://github.com/vitoriasantos03-web/vitoria-finance) — controle financeiro pessoal full stack com FastAPI, HTML, CSS e JavaScript.
 - [Sistema de Agendamentos](https://github.com/vitoriasantos03-web/sistema-de-agendamentos-django) — aplicação Django com CRUD e proteção contra conflito de horário.
+- [Estoque API](https://github.com/vitoriasantos03-web/estoque-api-spring) — API REST de controle de estoque em Java e Spring Boot, com CRUD, validação, JPA/H2, tratamento de erros e testes automatizados.
 
 ## Contato
 
