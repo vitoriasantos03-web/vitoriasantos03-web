@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou a Vitória Santos 👋
 
-<!--
-**vitoriasantos03-web/vitoriasantos03-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora full stack em Maceió/AL, com experiência desde 2023 no desenvolvimento e manutenção de sistemas em Python e Java e na criação de aplicações web com HTML, CSS, JavaScript, Flask e Django.
 
-Here are some ideas to get you started:
+Já atendi mais de 100 clientes entre trabalho autônomo e a Infotec, atuando do levantamento de requisitos à entrega final: correção de falhas, testes, documentação e suporte técnico. Também fui instrutora de Python, o que me ensinou a explicar código de forma simples.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+- **Linguagens:** Python (avançado), Java e JavaScript (intermediário), C/C++
+- **Back-end:** Django, Flask, FastAPI
+- **Front-end:** HTML, CSS, JavaScript
+- **Outros:** Excel (automação de planilhas), tradução português–inglês
+
+## Projetos em destaque
+
+- [Vitória Finance](https://github.com/vitoriasantos03-web/vitoria-finance) — controle financeiro pessoal full stack com FastAPI, HTML, CSS e JavaScript.
+- [Sistema de Agendamentos](https://github.com/vitoriasantos03-web/sistema-de-agendamentos-django) — aplicação Django com CRUD e proteção contra conflito de horário.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/vitoria-santos-217332270/
+- Busco oportunidades remotas ou híbridas como desenvolvedora full stack, back-end ou front-end.
